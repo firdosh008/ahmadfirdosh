@@ -1,0 +1,73 @@
+@layer layout {
+  .skills {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    background: var(--backgroundLight);
+    padding-top: var(--space5XL);
+    padding-bottom: var(--space5XL);
+
+    @media (--mediaMobile) {
+      padding-top: var(--space3XL);
+      padding-bottom: var(--space3XL);
+    }
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space2XL);
+    margin-top: var(--space3XL);
+
+    @media (--mediaTablet) {
+      grid-template-columns: 1fr;
+      gap: var(--spaceL);
+    }
+  }
+
+  .card {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radiusM);
+    padding: var(--space2XL);
+
+    @media (--mediaMobile) {
+      padding: var(--spaceL);
+    }
+  }
+
+  .index {
+    display: block;
+    margin-bottom: var(--spaceM);
+    font-family: var(--fontStackDisplay);
+    font-size: var(--fontSizeH4);
+    color: color-mix(in lab, var(--text) 30%, transparent);
+  }
+
+  .cardTitle {
+    margin: 0 0 var(--spaceL);
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spaceS);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .tag {
+    padding: var(--spaceXS) var(--spaceM);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    background: var(--backgroundLight);
+    color: var(--textTitle);
+    font-size: var(--fontSizeBodyXS);
+    font-weight: var(--fontWeightMedium);
+    line-height: 1.5;
+  }
+}

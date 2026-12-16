@@ -3,16 +3,13 @@ import { motion } from 'framer-motion';
 import { fadeUp, staggerChildren } from '~/utils/motion';
 import styles from './credibility.module.css';
 
-// The line that justifies the rate (design spec §3, §4.1.2). A business owner
-// who can't evaluate "multi-agent orchestration" can still read these five and
-// conclude this isn't the ₹20k web designer they were about to call. Facts
-// about him only — nothing here claims a result on a client's behalf.
+// Production metrics and engineering proof strip rendered inside the client band.
 const CREDENTIALS = [
-  { value: '3 years', label: 'shipping client work' },
-  { value: '18 months', label: 'production AI engineering' },
-  { value: 'Anthropic', label: 'certified' },
-  { value: 'IEEE', label: 'published' },
-  { value: 'Top 6%', label: 'on LeetCode' },
+  { value: '92%', label: 'AWS cost cut' },
+  { value: '7x–11x', label: 'faster queries & eval' },
+  { value: '$0.015', label: 'median query cost' },
+  { value: '100K+', label: 'daily records pipelined' },
+  { value: '370+ PRs', label: 'zero regressions' },
 ];
 
 /**

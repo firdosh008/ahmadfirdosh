@@ -11,12 +11,12 @@ import styles from './hero.module.css';
 
 // Typed into the pill like a search box: firdosh/<skill>.
 const ROLES = [
-  'full-stack-developer',
-  'ai-engineer',
+  'ai-&-full-stack',
+  'multi-agent-systems',
+  'rag-&-mcp-pipelines',
+  'duckdb-&-fastapi',
   'react-&-nextjs',
-  'python-&-fastapi',
-  'aws-&-cloudflare',
-  'automations',
+  'aws-serverless',
 ];
 
 function TypedRole() {
@@ -107,7 +107,7 @@ export function Hero({ id, sectionRef }) {
             <Text
               as="p"
               className={styles.eyebrowPill}
-              aria-label="Full-stack developer and AI engineer"
+              aria-label="AI and Full-Stack Engineer"
             >
               <svg
                 className={styles.eyebrowSearchIcon}
@@ -133,14 +133,15 @@ export function Hero({ id, sectionRef }) {
           </motion.div>
           <motion.div variants={heroFadeUp}>
             <Heading level={1} as="h1" className={styles.title}>
-              Websites and apps that bring in{' '}
-              <em className={styles.titleAccent}>customers</em>, not just compliments.
+              Production AI &amp; full-stack systems built for{' '}
+              <em className={styles.titleAccent}>speed</em> and scale.
             </Heading>
           </motion.div>
           <motion.div variants={heroFadeUp}>
             <Text className={styles.subtitle} size="l" as="p">
-              Full-stack and AI development in Dehradun, for businesses and agencies —
-              from a first website to a custom tool.
+              AI &amp; Full-Stack Engineer shipping production multi-agent systems, RAG
+              pipelines, and low-latency LLM architectures — cutting cloud infra costs by
+              92% and inference/pipeline latency by 7x–11x from prototype to production.
             </Text>
           </motion.div>
           <motion.div className={styles.actions} variants={heroFadeUp}>

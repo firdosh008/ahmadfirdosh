@@ -8,27 +8,28 @@ import { baseMeta } from '~/utils/meta';
 import { getWhatsAppLink } from '~/utils/contact';
 import { motion } from 'framer-motion';
 import { fadeUp, revealViewport, heroStagger } from '~/utils/motion';
-import config from '~/config.json';
 import {
   siAnthropic,
-  siCloudflare,
+  siApacheparquet,
+  siCrewai,
+  siDuckdb,
   siFastapi,
   siGooglegemini,
-  siLangchain,
+  siLanggraph,
   siMlflow,
-  siNeo4j,
+  siModelcontextprotocol,
   siNextdotjs,
   siNodedotjs,
-  siPostgresql,
   siPython,
   siReact,
-  siSupabase,
   siTypescript,
 } from 'simple-icons';
 import { Hero } from './hero';
 import { Billboard } from './billboard';
 import { ProjectCarousel } from './carousel';
 import { TestimonialStack } from './testimonial-stack';
+import { Experience } from './experience';
+import { Skills } from './skills';
 import { ScatterFlight } from './scatter-flight';
 import { HandoffFlight } from './handoff-flight';
 import { ClientBand } from './client-band';
@@ -37,8 +38,9 @@ import styles from './home.module.css';
 
 export const meta = () => {
   return baseMeta({
-    title: 'Full-Stack Developer & AI Engineer, Dehradun',
-    description: `Websites, web apps, and AI tools for businesses and agencies. ${config.name} builds them in Dehradun and usually replies on WhatsApp the same day.`,
+    title: 'AI & Full-Stack Engineer',
+    description:
+      'AI & Full-Stack Engineer shipping production multi-agent systems, RAG pipelines, and low-latency LLM architectures — cutting cloud infra costs by 92% and inference/pipeline latency by 7x–11x from prototype to production.',
   });
 };
 
@@ -51,6 +53,8 @@ export const Home = () => (
     <Billboard id="achievements" />
     <ProjectCarousel id="more-work" />
     <TestimonialStack id="testimonials" />
+    <Experience id="experience" />
+    <Skills id="skills" />
     <WhatWeBuild id="what-i-build" />
     <WhoWeWorkWith />
     <ClosingCta />
@@ -64,25 +68,26 @@ export const Home = () => (
 // of the section box and stay clear of the middle, where the words sit; the
 // threads are drawn from the centre out to each mark.
 //
-// `mono` is for the brands whose own colour is near-black: left as-is they
-// disappear against a dark page, so those take the page's text colour instead.
+// `mono` is for brands whose own colour is near-black or high-luminance yellow:
+// left as-is they disappear against dark or cream backgrounds, so those take
+// the page's text colour instead.
 const STACK = [
   // Two columns clear of the middle: the panel in the centre is opaque, so
   // anything placed behind it is simply lost.
   { icon: siAnthropic, mono: true, x: 12, y: 9 },
   { icon: siGooglegemini, x: 21, y: 20 },
-  { icon: siLangchain, x: 5, y: 26 },
-  { icon: siPython, x: 17, y: 39 },
-  { icon: siFastapi, x: 6, y: 54 },
-  { icon: siMlflow, x: 17, y: 69 },
-  { icon: siNeo4j, x: 7, y: 86 },
+  { icon: siModelcontextprotocol, mono: true, x: 5, y: 26 },
+  { icon: siLanggraph, x: 17, y: 39 },
+  { icon: siCrewai, x: 6, y: 54 },
+  { icon: siPython, x: 17, y: 69 },
+  { icon: siFastapi, x: 7, y: 86 },
   { icon: siNextdotjs, mono: true, x: 88, y: 9 },
-  { icon: siCloudflare, x: 79, y: 20 },
-  { icon: siReact, x: 95, y: 26 },
-  { icon: siTypescript, x: 83, y: 39 },
-  { icon: siNodedotjs, x: 94, y: 54 },
-  { icon: siPostgresql, x: 83, y: 69 },
-  { icon: siSupabase, x: 93, y: 86 },
+  { icon: siReact, x: 79, y: 20 },
+  { icon: siTypescript, x: 95, y: 26 },
+  { icon: siDuckdb, mono: true, x: 83, y: 39 },
+  { icon: siApacheparquet, x: 94, y: 54 },
+  { icon: siMlflow, x: 83, y: 69 },
+  { icon: siNodedotjs, x: 93, y: 86 },
 ];
 
 const ClosingCta = () => (

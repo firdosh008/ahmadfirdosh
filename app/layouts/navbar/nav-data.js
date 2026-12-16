@@ -4,6 +4,10 @@ export const navLinks = [
     pathname: '/#more-work',
   },
   {
+    label: 'Experience',
+    pathname: '/#experience',
+  },
+  {
     label: 'Services',
     pathname: '/services',
   },
