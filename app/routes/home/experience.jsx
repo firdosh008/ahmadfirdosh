@@ -9,10 +9,10 @@ import styles from './experience.module.css';
 const EXPERIENCE = [
   {
     id: 'independent-ai-consultant',
-    role: 'Independent AI Consultant',
+    role: 'Lead AI Systems Consultant',
     headerLine:
-      'Independent AI Consultant | Remote (Enterprise Operations Client) | May 2026 - Present',
-    company: 'Remote (Enterprise Operations Client)',
+      'Lead AI Systems Consultant | Remote (US Enterprise Operations Platform — NDA) | May 2026 – Present',
+    company: 'Remote (US Enterprise Operations Platform — NDA)',
     period: 'May 2026 – Present',
     current: true,
     bullets: [
@@ -29,37 +29,42 @@ const EXPERIENCE = [
       {
         lead: 'AWS Serverless Pipeline (S3, DynamoDB, Lambda):',
         detail:
-          'transformed 100K+ daily records; retired idle schedulers/GSIs and added write/config caching, slashing daily AWS spend by 92% ($11.27 to $0.86/day; Lambda -95%, DynamoDB -97%).',
+          'transformed 100K+ daily records; retired idle schedulers/GSIs and added write/config caching, cutting daily AWS spend by 92% ($11.27 to $0.86/day; Lambda -95%, DynamoDB -97%).',
+      },
+      {
+        lead: 'Task-Timetable Compliance & Anomaly Detection Engine:',
+        detail:
+          'designed config-driven compliance evaluation, SOP tracking, behavior analysis, and automated early-warning alerts across distributed customer sites.',
       },
       {
         lead: 'Engineering Handoffs & Mentoring:',
         detail:
-          'led client architecture handoffs and 370+ PR merges mentoring internal developers with zero regressions.',
+          'led client architecture handoffs, code reviews, and 370+ PR merges mentoring internal developers across full-stack, AI, and AWS delivery with zero regressions.',
       },
     ],
   },
   {
     id: 'mercemur-technologies',
-    role: 'AI & Full-Stack Engineer',
-    headerLine: 'Mercemur Technologies | Apr 2025 – Jan 2026',
-    company: 'Mercemur Technologies',
+    role: 'AI Full-Stack Developer',
+    headerLine: 'Mercemur Technologies Private Limited | Apr 2025 – Jan 2026',
+    company: 'Mercemur Technologies Private Limited',
     period: 'Apr 2025 – Jan 2026',
     current: false,
     bullets: [
       {
         lead: 'Multi-Agent FastAPI Platform:',
         detail:
-          'built a multi-agent FastAPI backend and visual flow-based React interface powering dynamic LLM workflow orchestration, vector databases, and tool integrations across client deployments.',
+          'built a multi-agent FastAPI backend and visual flow-based React interface powering dynamic LLM workflow orchestration, vector databases, and tool integrations across business use cases.',
       },
       {
         lead: 'MLflow Observability:',
         detail:
-          'implemented MLflow observability for end-to-end experiment tracking, latency/cost telemetry, and performance monitoring across production AI agents.',
+          'implemented MLflow observability for end-to-end experiment tracking, latency/cost telemetry, and evaluation metrics across production AI agents.',
       },
       {
         lead: '5–7 Min RFP Automation:',
         detail:
-          'architected an agentic RFP automation system using specialized AI agents, reducing end-to-end proposal generation to 5–7 minutes with higher bid consistency and accuracy.',
+          'architected an LLM automation system for RFP workflows using specialized agents with validation layers, processing each customer’s RFP in 5–7 minutes.',
       },
     ],
   },

@@ -40,7 +40,7 @@ export const meta = () => {
   return baseMeta({
     title: 'AI & Full-Stack Engineer',
     description:
-      'AI & Full-Stack Engineer shipping production multi-agent systems, RAG pipelines, and low-latency LLM architectures — cutting cloud infra costs by 92% and inference/pipeline latency by 7x–11x from prototype to production.',
+      'AI & Full-Stack Engineer with 3+ years of experience building production LLM agents, RAG workflows, and web platforms using Python/FastAPI, TypeScript/Next.js, and AWS — handling 100K+ daily records, cutting eval latency (18s to 1.6s), query cost ($0.015 median), and AWS spend by 92% across 370+ merged PRs.',
   });
 };
 

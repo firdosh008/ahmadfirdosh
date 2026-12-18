@@ -10,6 +10,7 @@ const SKILL_GROUPS = [
     title: 'AI & Multi-Agent Systems',
     items: [
       'MCP (Model Context Protocol)',
+      'Agent Skills',
       'RAG Pipelines',
       'LangGraph',
       'CrewAI',
